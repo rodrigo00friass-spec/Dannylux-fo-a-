@@ -1,0 +1,6 @@
+{
+  "name": "Dinastia store",
+  "description": "By axelto1122 in discord.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
